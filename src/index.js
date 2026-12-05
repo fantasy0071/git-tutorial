@@ -1,2 +1,2 @@
-console.log('error');
-console.log('tutorial');
+console.log('index.js');
+console.log('version1');
